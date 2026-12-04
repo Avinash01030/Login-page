@@ -1,90 +1,49 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login-Page</title>
-   
-    <script src="https://cdn.tailwindcss.com"></script>
-
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <script src="https://cdn.tailwindcss.com">
+    </script>
 </head>
 
 <body>
+    <div class="bg-[#D1F5BE] min-h-screen flex justify-center items-center">
+        <div class="p-8 w-full max-w-sm bg-[#9DB17C] rounded-xl">
 
-    <div class="min-h-screen flex items-center justify-center bg-blue-200">
+            <h1 class="text-center mb-2 text-white text-4xl font-bold">Login</h1>
+            <p class="text-center text-2xl text-white mb-8">Please login to your account</p>
 
-        
-        <div class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-md">
-
-            <h1 class="text-3xl font-bold text-center mb-2 text-blue-600">
-                Welcome Back
-            </h1>
-
-            <p class="text-center mb-8 text-gray-600">
-                Please login to your account
-            </p>
-
-            
             <div class="mb-5">
-                <label class="block text-gray-700 mb-2">
+                <label class="block text-white mb-2">
                     Email Address
                 </label>
+                <input type="email" placeholder="Enter your email"
+                    class="w-full p-3 rounded-lg border border-[#D1F5BE] focus:outline-none focus:ring-[#D1F5BE] text-gray-600 focus:ring-2 ">
 
-                <input
-                    type="email"
-                    placeholder="Enter your email"
-                    class="w-full p-3 border border-gray-300 rounded-lg
-                    focus:outline-none focus:ring-2 focus:ring-blue-500"
-                >
             </div>
-
-            <div class="mb-5">
-                <label class="block text-gray-700 mb-2">
+            <div>
+                <label class="block mb-2 text-white">
                     Password
                 </label>
-
-                <input
-                    type="password"
-                    placeholder="Enter your password"
-                    class="w-full p-3 border border-gray-300 rounded-lg
-                    focus:outline-none focus:ring-2 focus:ring-blue-500"
-                >
-            </div>
-
-            
-            <div class="flex justify-between items-center mb-6">
-
-                <label class="flex items-center gap-2 text-sm">
-                    <input type="checkbox">
-                    Remember me
-                </label>
-
-                <a href="#" class="text-red-600 text-sm">
-                    Forgot Password?
-                </a>
+                <input type="password" placeholder="Enter your password"
+                    class="w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D1F5BE] text-gray-600">
 
             </div>
-
-            
-            <button class="w-full bg-blue-600 text-white p-3
-            rounded-lg font-semibold hover:bg-blue-700 transition">
-                Login
-            </button>
-
-            
-            <p class="text-center text-gray-500 mt-6">
-                Don't have an account?
-                <a href="#" class="text-blue-600 font-semibold">
-                    Sign Up
-                </a>
-            </p>
-
+                    <div class="flex justify-between mt-4">
+                        
+                        <label for="checkbox">
+                            <input type="checkbox" class="h-4 w-4 cursor-pointer">
+                            Remember me
+                        </label>
+                        <a href="#" class="text-red-500">Forget Password ?</a>
+                    </div>
+                    <button class="max-w-sm w-full p-2 mt-10 hover:bg-amber-100 hover:text-green-500 bg-white rounded-lg">Login</button>
         </div>
-
     </div>
-
 </body>
+
 </html>
